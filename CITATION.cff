@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Shabani"
+  given-names: "Laerti"
+  orcid: "https://orcid.org/0009-0004-7588-9032"
+title: "Curvature-Grokking"
+version: 2.0.0
+software-doi: 10.5281/zenodo.25731870
+softare-doi: 10.5281/zenodo.25729502
+doi: 10.5281/zenodo.25731870
+date-released: 2026-08-30
+url: "https://github.com/Feonixid/Curvature-Grokking"

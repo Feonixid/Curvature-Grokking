@@ -75,9 +75,9 @@ context).
 
 ## Zenodo
 
-Paper-DOI → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25731870.svg)](https://doi.org/10.5281/zenodo.25731870)
+Paper-DOI → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25731870-blue)](https://doi.org/10.5281/zenodo.25731870)
 
-Software-DOI → [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22666519.svg)](https://doi.org/10.5281/zenodo.22666519)
+Software-DOI → [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22666519-blue)](https://doi.org/10.5281/zenodo.22666519)
 
 ## License
 
